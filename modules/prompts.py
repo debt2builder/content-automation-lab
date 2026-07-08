@@ -1,17 +1,21 @@
 def get_content_prompt(topic):
-
     return f"""
-    Kamu adalah content strategist.
+Buatkan 10 ide konten TikTok tentang {topic}.
 
-    Buat 10 ide konten pendek TikTok dalam Bahasa Indonesia.
+Balas HANYA dalam format JSON valid.
 
-    Topik:
-    {topic}
+Format:
 
-    Format:
+[
+  {{
+    "title": "judul",
+    "hook": "hook",
+    "content": "isi konten",
+    "cta": "call to action"
+  }}
+]
 
-    Judul:
-    Hook:
-    Isi:
-    CTA:
-    """
+Jangan gunakan markdown.
+Jangan gunakan ```json.
+Jangan beri penjelasan tambahan.
+"""
